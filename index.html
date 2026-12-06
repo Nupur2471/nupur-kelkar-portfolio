@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nupur Kelkar | Product Manager Portfolio</title>
+<meta name="description" content="Nupur Kelkar is a product manager with 2.5 years of experience at Jio Platforms, now pursuing an MBA and MS in Quantitative Finance at Northeastern University in Boston. Seeking a Product Management co-op for Summer 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,ital,wght@8..60,0,500;8..60,0,600;8..60,1,500&display=swap">
+<style>
+:root{
+  --ground:#FFFFFF;
+  --surface:#F2F7FD;
+  --ink:#172033;
+  --muted:#556275;
+  --line:#DCE5F0;
+  --green:#2E62B0;
+  --green-soft:#DCEAFB;
+  --marigold:#8DB3E8;
+  --marigold-ink:#2E62B0;
+  --focus:#2E62B0;
+  --on-accent:#FFFFFF;
+  --hl:#C9DDF9;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#111827;--surface:#182234;--ink:#EEF3FA;--muted:#A9B6C8;--line:#2A3850;
+    --green:#9CC3F5;--green-soft:#1E3352;--marigold:#7FA6DA;--marigold-ink:#B9D4F7;--focus:#9CC3F5;--on-accent:#111827;--hl:#2B4673;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#111827;--surface:#182234;--ink:#EEF3FA;--muted:#A9B6C8;--line:#2A3850;
+  --green:#9CC3F5;--green-soft:#1E3352;--marigold:#7FA6DA;--marigold-ink:#B9D4F7;--focus:#9CC3F5;--on-accent:#111827;--hl:#2B4673;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ground)}
+h1,h2,h3{font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.05;margin:0;font-weight:700}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* nav */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ground);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:64px;padding-top:8px;padding-bottom:8px}
+.brand{font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-0.01em}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.mono{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:12px 12px 12px 4px;background:var(--green);color:var(--on-accent);font-size:14px;font-weight:700;letter-spacing:0.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px}
+.hl{background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 .1em;margin:0 -.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+main .concept,main .result{border-radius:20px 20px 20px 6px}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--muted);text-decoration:none;font-weight:500;font-size:15px;border-radius:8px}
+.top nav a:hover{color:var(--ink);background:var(--surface)}
+
+/* hero */
+.hero{padding:72px 0 40px}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:500;color:var(--green);background:var(--green-soft);padding:6px 14px;border-radius:999px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+.hero h1{font-size:clamp(40px,6.4vw,80px);font-weight:700;letter-spacing:-0.03em;margin:28px 0 24px;max-width:14ch}
+.lede{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:58ch;margin:0}
+.lede strong{color:var(--ink);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none}
+.btn.primary{background:var(--green);color:var(--on-accent)}
+.btn.primary:hover{background:var(--ink);color:var(--ground)}
+.btn.ghost{border:1.5px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink)}
+
+/* path */
+.curve{margin-top:36px;max-width:780px;background:var(--surface);border:1px solid var(--line);border-radius:18px 18px 18px 6px;padding:16px 20px 18px}
+.curve h2{font-size:15px;font-weight:700;margin-bottom:14px}
+.stops{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
+.stops::before{content:"";position:absolute;left:6px;right:6px;top:6px;height:2px;background:var(--line)}
+.stops li{position:relative;display:flex;flex-direction:column;gap:2px;padding-top:20px;font-size:12.5px;color:var(--muted);line-height:1.4}
+.stops li::before{content:"";position:absolute;top:0;left:0;width:10px;height:10px;border-radius:50%;background:var(--ground);border:2px solid var(--green)}
+.stops .yr{font-size:12px;font-weight:600;color:var(--green);font-variant-numeric:tabular-nums}
+.stops b{font-size:14px;color:var(--ink);font-weight:700}
+.stops li.goal::before{background:var(--green)}
+.stops li.goal b{color:var(--green)}
+@media (max-width:760px){
+  .curve{padding:18px 20px}
+  .stops{grid-template-columns:1fr;gap:14px}
+  .stops::before{left:6px;right:auto;top:6px;bottom:6px;width:2px;height:auto}
+  .stops li{padding:0 0 0 24px}
+}
+
+/* sections */
+section.block{padding:88px 0;border-top:1px solid var(--line)}
+#concepts{background:var(--surface)}
+#concepts .concept{background:var(--ground)}
+.contact{background:var(--surface)}
+.block-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:40px}
+.block-head h2{font-size:clamp(34px,4.6vw,56px);letter-spacing:-0.025em}
+.block-head p{margin:0;color:var(--muted);max-width:46ch}
+
+/* work */
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px 56px;padding:40px 0;border-bottom:1px solid var(--line)}
+.case:last-child{border-bottom:0;padding-bottom:0}
+.case:first-of-type{padding-top:0}
+.case .where{font-size:15px;color:var(--muted);margin:0 0 10px}
+.case h3{font-size:clamp(26px,3vw,34px);letter-spacing:-0.02em;margin-bottom:14px}
+.case p.body{margin:0 0 12px;max-width:58ch}
+.case p.body strong{color:var(--ink);font-weight:600}
+.result{display:flex;flex-direction:column;gap:18px;align-self:start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+.result div{display:flex;flex-direction:column}
+.result .num{font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:800;font-size:44px;line-height:1;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
+.result .lbl{font-size:15px;color:var(--muted);margin-top:4px}
+@media (max-width:820px){.case{grid-template-columns:1fr}}
+
+/* concepts */
+.concepts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+@media (min-width:900px){.concepts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.concept{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.tag{align-self:flex-start;font-size:14px;font-weight:600;color:var(--marigold-ink);border:1.5px solid var(--marigold);padding:3px 12px;border-radius:999px}
+.concept h3{font-size:30px;letter-spacing:-0.02em}
+.concept p{margin:0}
+.concept dl{margin:4px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}
+.concept dt{color:var(--muted)}
+.concept dd{margin:0}
+.concept a.more{margin-top:auto;font-weight:600}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px}
+.about p{margin:0 0 18px;max-width:60ch}
+.about .about-lead{font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(24px,2.6vw,30px);font-weight:700;line-height:1.2;letter-spacing:-0.015em;color:var(--ink);margin-bottom:24px}
+.facts{display:flex;flex-direction:column;gap:22px}
+.facts h3{font-size:18px;margin-bottom:6px}
+.facts p{margin:0;color:var(--muted);font-size:15px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:8px 0 0;padding:0}
+.skills li{font-size:14px;padding:4px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.tool-group{margin:16px 0 0 !important;font-size:14px !important;font-weight:600;color:var(--ink) !important}
+@media (max-width:820px){.about{grid-template-columns:1fr}}
+.how-title{font-size:22px;margin:32px 0 14px}
+.how{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-direction:column;gap:14px;max-width:60ch}
+.how li{padding-left:18px;border-left:3px solid var(--green)}
+.how b{display:block;color:var(--ink)}
+.outside{color:var(--muted)}
+
+/* contact */
+.contact{padding:96px 0 72px;border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(40px,6.4vw,80px);letter-spacing:-0.035em;max-width:16ch;margin-bottom:28px}
+.contact .links{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
+
+/* identity: logo + serif headings */
+:root{--serif:"Source Serif 4","Times New Roman",Times,Georgia,serif}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-0.01em}
+.hero h1{font-weight:600;letter-spacing:-0.02em;line-height:1.08}
+.block-head h2,.contact h2,.case h3,.concept h3{letter-spacing:-0.01em}
+.result .num{font-family:var(--serif);font-weight:600;letter-spacing:-0.01em}
+.about .about-lead{font-family:var(--serif);font-weight:600;font-style:italic;letter-spacing:-0.005em}
+.brand-name{font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:-0.01em}
+.logo{width:34px;height:34px;flex:none}
+.logo.small{width:24px;height:24px}
+.lg-fill{fill:var(--green)}
+.lg-sq{fill:none;stroke:var(--ink);stroke-width:2.4}
+.lg-ci{fill:none;stroke:var(--green);stroke-width:2.4}
+.lg-sq.big,.lg-ci.big{stroke-width:3}
+.mark-label{font-family:var(--serif);font-style:italic;font-size:22px;fill:var(--muted)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero-mark{margin:0;max-width:340px;justify-self:end;width:100%}
+.hero-mark svg{display:block;width:100%;height:auto}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-mark{display:none}}
+.foot{display:flex;align-items:center;gap:10px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="lc1"><rect x="4" y="13" width="22" height="22" rx="4"></rect></clipPath></defs><circle class="lg-fill" cx="25" cy="15" r="11" clip-path="url(#lc1)"></circle><rect class="lg-sq" x="4" y="13" width="22" height="22" rx="4"></rect><circle class="lg-ci" cx="25" cy="15" r="11"></circle></svg><span class="brand-name">Nupur Kelkar</span></a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#concepts">Concepts</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid"><div class="hero-text">
+    <span class="status">Looking for a Product Management co-op, Summer 2027</span>
+    <h1>I build products where data meets <span class="hl">real user needs.</span></h1>
+    <p class="lede">Product manager with 2.5 years of experience at <strong>Jio Platforms</strong>, where I worked on JioBlackRock’s digital mutual fund platform and an AI fault-detection system for Jio’s telecom network. Currently pursuing an <strong>MBA and an MS in Quantitative Finance</strong> at Northeastern University in Boston.</p>
+    <div class="ctas">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+    </div>
+    <figure class="hero-mark" aria-hidden="true">
+      <svg viewBox="0 0 320 300">
+        <defs><clipPath id="hm"><rect x="30" y="100" width="170" height="170" rx="24"></rect></clipPath></defs>
+        <circle class="lg-fill" cx="200" cy="110" r="90" clip-path="url(#hm)"></circle>
+        <rect class="lg-sq big" x="30" y="100" width="170" height="170" rx="24"></rect>
+        <circle class="lg-ci big" cx="200" cy="110" r="90"></circle>
+        <text class="mark-label" x="54" y="246">Data</text>
+        <text class="mark-label" x="222" y="76">Users</text>
+      </svg>
+    </figure>
+    </div>
+
+    <div class="curve" aria-labelledby="curve-title">
+      <h2 id="curve-title"><span class="hl">The path so far</span></h2>
+      <ol class="stops">
+        <li><span class="yr">2020</span><b>AIESEC</b><span>Led partnerships and a 12-person team</span></li>
+        <li><span class="yr">2023</span><b>B.Tech, IT</b><span>Pillai College of Engineering, Mumbai</span></li>
+        <li><span class="yr">Dec 2023</span><b>Jio Platforms</b><span>Associate Product Manager</span></li>
+        <li><span class="yr">Sep 2026</span><b>Northeastern</b><span>MBA and MS Quant Finance</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="block" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="block-head">
+        <h2 id="work-title"><span class="hl">Shipped work</span></h2>
+      </div>
+
+      <article class="case">
+        <div>
+          <p class="where">Jio Platforms · Network operations · AI product</p>
+          <h3>Launched an AI platform that finds network faults automatically and cut resolution time by 40%+</h3>
+          <p class="body"><strong>The problem:</strong> When something broke in the network, finding the fault and getting it to the right team took too long, which hurt customers and raised support costs.</p>
+          <p class="body"><strong>What I did:</strong> Led the Intelligent Network Platform from requirements to launch. I defined the MVP, wrote the product requirements, set the success metrics and worked with engineering and operations to roll out automated fault detection.</p>
+        </div>
+        <div class="result">
+          <div><span class="num">40%+</span><span class="lbl">faster issue resolution</span></div>
+          <div><span class="num">~$11K</span><span class="lbl">saved per month in operating costs (~₹10 lakh)</span></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <p class="where">Jio AirFiber · Growth · Data product</p>
+          <h3>Launched a real-time targeting platform that powered AirFiber campaigns for 5.5M+ users</h3>
+          <p class="body"><strong>The problem:</strong> AirFiber, Jio’s home broadband service, needed to reach the right customers at the right time instead of sending the same campaign to everyone.</p>
+          <p class="body"><strong>What I did:</strong> Owned the requirements for a real-time platform that uses predictive analytics and customer segmentation to decide who to target. I also improved the payment and onboarding flow through user research and A/B testing to lift conversion and retention.</p>
+        </div>
+        <div class="result">
+          <div><span class="num">5.5M+</span><span class="lbl">users reached through targeted campaigns</span></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <p class="where">JioBlackRock · Fintech · Regulated product</p>
+          <h3>Brought JioBlackRock’s digital mutual fund platform to market 20% faster, ready for regulators</h3>
+          <p class="body"><strong>The problem:</strong> Launching an investment platform in India means meeting strict financial regulations before day one, with business, technology, compliance and operations teams all depending on each other.</p>
+          <p class="body"><strong>What I did:</strong> Drove the roadmap for an AI-enabled mutual fund platform, prioritizing which features had to be compliance-ready at launch and which could follow. I aligned all four teams on scope and timelines so no one was blocked waiting on another.</p>
+        </div>
+        <div class="result">
+          <div><span class="num">20%</span><span class="lbl">faster time-to-market</span></div>
+          <div><span class="num">4</span><span class="lbl">teams aligned: business, tech, compliance, operations</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="concepts" aria-labelledby="concepts-title">
+    <div class="wrap">
+      <div class="block-head">
+        <h2 id="concepts-title"><span class="hl">Product concepts</span></h2>
+      </div>
+      <div class="concepts">
+        <article class="concept">
+          <span class="tag">Concept</span>
+          <h3>AirFiber campaigns on a lakehouse</h3>
+          <p>Campaign teams waited on analysts for every new segment, and each team measured conversion its own way. I proposed moving campaign data to Azure Databricks: governed Delta tables in Unity Catalog, one shared table of propensity scores, and a single agreed definition of a converted customer.</p>
+          <dl>
+            <dt>User</dt><dd>AirFiber campaign and growth managers</dd>
+            <dt>MVP</dt><dd>Self-serve segments on governed tables, one conversion metric</dd>
+            <dt>Metric</dt><dd>Days from campaign brief to live campaign</dd>
+          </dl>
+        </article>
+        <article class="concept">
+          <span class="tag">Concept</span>
+          <h3>Ask the network</h3>
+          <p>Ops managers had faults detected automatically but still filed tickets to get answers like “which areas had the most repeat faults this week?” I proposed a Databricks AI/BI Genie space on the network platform’s fault data, with verified SQL for recurring questions and Unity Catalog permissions so each regional manager sees only their own region.</p>
+          <dl>
+            <dt>User</dt><dd>Regional network operations managers</dd>
+            <dt>MVP</dt><dd>Genie space on curated fault tables, 20 verified questions</dd>
+            <dt>Metric</dt><dd>Benchmark accuracy before rollout, then analyst tickets avoided</dd>
+          </dl>
+        </article>
+        <article class="concept">
+          <span class="tag">Concept</span>
+          <h3>Settle</h3>
+          <p>An AI guide that helps international students build US credit from zero, starting without an SSN.</p>
+          <dl>
+            <dt>User</dt><dd>New F-1 students with no US credit history</dd>
+            <dt>MVP</dt><dd>Document check, credit roadmap, AI assistant</dd>
+            <dt>Metric</dt><dd>Share of users with a first credit score in six months</dd>
+          </dl>
+        </article>
+        <article class="concept">
+          <span class="tag">Concept</span>
+          <h3>Bounceback</h3>
+          <p>A dashboard that explains why a small merchant’s payments failed and what to do about each one.</p>
+          <dl>
+            <dt>User</dt><dd>Online small businesses on Stripe</dd>
+            <dt>MVP</dt><dd>AI failure reasons, recovery actions, retry scheduling</dd>
+            <dt>Metric</dt><dd>Recovery rate of failed revenue</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="block-head">
+        <h2 id="about-title"><span class="hl">About</span></h2>
+      </div>
+      <div class="about">
+        <div>
+          <p class="about-lead">Engineer by training, product manager by choice.</p>
+          <p>I studied information technology in Mumbai. At Jio Platforms I moved into product and spent two and a half years on products used by millions: a mutual fund platform with BlackRock, an AI tool for network operations, and campaign platforms for AirFiber.</p>
+          <p>I came to Northeastern to strengthen the business and analytical side of how I build. Before Jio, I spent over two years with AIESEC, building 30+ partnerships and running international exchange programs through the pandemic.</p>
+          <h3 class="how-title">How I work</h3>
+          <ul class="how">
+            <li><b>Read the data, then talk to the user.</b> Numbers show me where people drop off. Conversations tell me why.</li>
+            <li><b>Bring the hard stakeholders in early.</b> Involving legal, compliance and engineering from day one means fewer surprises and faster launches.</li>
+            <li><b>Agree on the metric before the roadmap.</b> If a team can’t name what success looks like, we’re not ready to build.</li>
+          </ul>
+        </div>
+        <div class="facts">
+          <div>
+            <h3>Education</h3>
+            <p>Northeastern University, D’Amore-McKim School of Business: MBA and MS in Quantitative Finance, 2028</p>
+            <p>Pillai College of Engineering, Mumbai University: B.Tech in Information Technology, 2023</p>
+          </div>
+          <div>
+            <h3>Toolbox</h3>
+            <p class="tool-group">Data and analytics</p>
+            <ul class="skills">
+              <li>SQL</li><li>Python</li><li>Excel</li><li>Tableau</li><li>Power BI</li><li>Azure Databricks</li><li>Customer data platforms</li>
+            </ul>
+            <p class="tool-group">Product and delivery</p>
+            <ul class="skills">
+              <li>Azure DevOps</li><li>PRDs and BRDs</li><li>Roadmapping</li><li>Backlog prioritization</li><li>Agile and Scrum</li><li>OKRs</li>
+            </ul>
+            <p class="tool-group">Experiments and growth</p>
+            <ul class="skills">
+              <li>A/B testing</li><li>KPI frameworks</li><li>Predictive analytics</li><li>Segmentation</li><li>Go-to-market</li>
+            </ul>
+            <p class="tool-group">Building and automation</p>
+            <ul class="skills">
+              <li>Cursor</li><li>n8n</li><li>API and SDK integrations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Building something people need? <span class="hl">Let’s talk.</span></h2>
+      <div class="links">
+        <a class="btn primary" href="mailto:kelkar.nu@northeastern.edu">Email me</a>
+        <a class="btn ghost" href="https://linkedin.com/in/nupur-kelkar">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot"><svg class="logo small" viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="lc2"><rect x="4" y="13" width="22" height="22" rx="4"></rect></clipPath></defs><circle class="lg-fill" cx="25" cy="15" r="11" clip-path="url(#lc2)"></circle><rect class="lg-sq" x="4" y="13" width="22" height="22" rx="4"></rect><circle class="lg-ci" cx="25" cy="15" r="11"></circle></svg><span>Boston, MA. © 2026 Nupur Kelkar.</span></div>
+</footer>
+
+</body>
+</html>
